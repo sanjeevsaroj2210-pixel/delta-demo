@@ -1,2 +1,2 @@
 # delta-demo
-hello!
+hello!.
